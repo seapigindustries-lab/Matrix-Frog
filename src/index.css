@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-frog-50: #f0fdf4;
+  --color-frog-100: #dcfce7;
+  --color-frog-200: #bbf7d0;
+  --color-frog-300: #86efac;
+  --color-frog-400: #4ade80;
+  --color-frog-500: #22c55e;
+  --color-frog-600: #16a34a;
+  --color-frog-700: #15803d;
+  --color-frog-800: #166534;
+  --color-frog-900: #14532d;
+  --color-frog-950: #052e16;
+
+  --color-urgent: #ef4444;
+  --color-important: #f59e0b;
+  --color-do: #22c55e;
+  --color-schedule: #3b82f6;
+  --color-delegate: #f59e0b;
+  --color-eliminate: #6b7280;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
